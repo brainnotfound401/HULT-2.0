@@ -1,0 +1,3 @@
+Earth images: NASA Blue Marble and Earth at Night (public domain, NASA Visible Earth),
+as packed with the three-globe example files (MIT, Vasco Asturiano). Resized and re-encoded here;
+night.jpg keeps only the city lights.
